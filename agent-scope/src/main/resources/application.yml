@@ -1,0 +1,12 @@
+server:
+  port: 8010
+
+spring:
+  profiles:
+    active: local
+
+
+ai:
+  base-url: ${base-url}
+  api-key:  ${apikey}
+  model-name: qwen4-max
