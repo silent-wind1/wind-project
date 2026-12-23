@@ -1,0 +1,11 @@
+# IDE
+.idea/
+
+# Build output
+target/
+
+# Local configuration with secrets and generated runtime data
+src/main/resources/application-local.yml
+src/main/resources/demo.json
+.agentscope/
+sessions/
