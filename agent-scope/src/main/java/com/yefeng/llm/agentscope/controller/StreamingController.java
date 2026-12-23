@@ -37,7 +37,8 @@ public class StreamingController {
 
         // 创建 Agent，注意 model 需要 stream(true)
         ReActAgent agent = ReActAgent.builder()
-                .name("WebAgent").toolkit(toolkit)
+                .name("WebAgent")
+                .toolkit(toolkit)
                 .model(OpenAIChatModel.builder()
                         .baseUrl(aiProperties.getBaseUrl())
                         .apiKey(aiProperties.getApiKey())
